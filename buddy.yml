@@ -5,7 +5,7 @@
     - action: "Run Cypress tests in Chrome"
       type: BUILD
       docker_image_name: cypress/browsers
-      docker_image_tag: 24.21.0
+      docker_image_tag: 26.14.0
       commands: |-
         npm ci
         npm run cy:verify
