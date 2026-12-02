@@ -1,22 +1,15 @@
 - pipeline: "Example Cypress Test"
-  trigger_mode: "MANUAL"
-  ref_name: "master"
-  ref_type: "BRANCH"
-  trigger_condition: "ALWAYS"
+  refs:
+    - refs/heads/master
   actions:
-    - action: "Execute: npm run cy:run on Chrome"
-      type: "BUILD"
-      working_directory: "/buddy/cypress-example-kitchensink"
-      docker_image_name: "cypress/browsers"
-      docker_image_tag: "24.21.0"
-      execute_commands:
-        - "npm install --force"
-        - "npm run cy:verify"
-        - "npm run start &"
-        - "npm run cy:run -- --browser chrome"
+    - action: "Run Cypress tests in Chrome"
+      type: BUILD
+      docker_image_name: cypress/browsers
+      docker_image_tag: 26.14.0
+      commands: |-
+        npm ci
+        npm run cy:verify
+        npm run start &
+        npm run cy:run -- --browser chrome
       cached_dirs:
-        - "/root/.cache/Cypress"
-      volume_mappings:
-        - "/:/buddy/cypress-example-kitchensink"
-      trigger_condition: "ALWAYS"
-      shell: "BASH"
+        - /root/.cache/Cypress
