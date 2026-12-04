@@ -73,7 +73,7 @@
     "eslint": "10.15.0",
     "eslint-plugin-cypress": "7.2.0",
     "eslint-plugin-mocha": "12.0.2",
-    "eslint-plugin-yml": "3.10.0",
+    "eslint-plugin-yml": "3.10.1",
     "globals": "17.14.0",
     "husky": "9.1.7",
     "start-server-and-test": "3.0.13"
