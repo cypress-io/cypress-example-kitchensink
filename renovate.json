@@ -41,6 +41,11 @@
     {
       "matchUpdateTypes": ["lockFileMaintenance"],
       "minimumReleaseAge": null
+    },
+    {
+      "description": "No automerge for runtime dependencies: their updates are committed as fix(deps), which publishes a release",
+      "matchDepTypes": ["dependencies"],
+      "automerge": false
     }
   ]
 }
