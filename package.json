@@ -69,7 +69,7 @@
     "@eslint/json": "2.1.2",
     "@html-eslint/eslint-plugin": "0.70.0",
     "@stylistic/eslint-plugin": "6.1.0",
-    "cypress": "16.6.0",
+    "cypress": "16.7.0",
     "eslint": "10.17.0",
     "eslint-plugin-cypress": "7.3.0",
     "eslint-plugin-mocha": "12.0.2",
